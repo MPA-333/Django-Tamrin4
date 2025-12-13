@@ -40,6 +40,7 @@ INSTALLED_APPS = [
     "app.main.apps.MainConfig",
     "app.introduction.apps.IntroductionConfig",
     "app.article.apps.ArticleConfig",
+    "app.workshop.apps.WorkshopConfig",
 ]
 
 MIDDLEWARE = [
