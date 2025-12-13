@@ -3,26 +3,22 @@
 {% block title %}باغ{% endblock %}
 
 {% block header %}
-    <nav class="navbar">
-        <div>
-            <ul class="navbar__ul">
-                <li><a href="{% url 'home' %}">خانه</a></li>
-                <li><a href="{% url 'department' %}">صفحه قبلی</a></li>
-            </ul>
-        </div>
-        <div>
-            <p class="navbar__p">محوطه باغ</p>
-        </div>
-    </nav>
+    
 {% endblock %}
 
 {% block main %}
-    <h1>جزئیاتی در مورد محوطه باغ فردوس</h1>
-    <div>
-        <div>
-            <h2>باغ</h2>
-            <img src="{{ load_media }}image/department/garden1.jpg" alt="باغ" height="250">
-            <p>
+    <div class="container-fluid bg-dark text-light text-center py-4">
+        <h1>جزئیاتی در مورد محوطه باغ فردوس</h1>
+    </div>
+    {% include "partials/navbar.html" %}
+    
+    <div class="container-fluid">
+        <div class="container-fluid my-4 text-center">
+            <h2 style="font-weight: bolder;">باغ</h2>
+            <img src="{{ load_media }}image/department/garden1.jpg" alt="باغ" style="width: 600px; height: 250px;">
+        </div>
+        <div class="container-fluid">
+            <p class="text-justify">
                 در دروه قاجار باغ‌های متعددی در تهران ایجاد شد که باغ فردوس یکی از آن‌ها به شمار می‌رود 
                 و توسط یکی از درباریان محمد شاه، ساخته شد. 
                 این باغ در واقع بخش کوچکی از باغ وسیع فردوس محسوب می‌شود که در گذشته اراضی میان اسدآباد و ولنجک در شمال، 
@@ -34,7 +30,7 @@
                 شاه این باغ را به‌عنوان هدیه عروسی به دخترش داد 
                 و معیر بعد از تکمیل عمارت جنوبی، جشن عروسی خود را در این محل برگزار کرد.
             </p>
-            <p>
+            <p class="text-justify">
                 بعد از مرگ معیر الممالک باغ به پسرش دوستعلی خان رسید؛ 
                 اما وی علاقه‌ای به حفظ باغ نداشت و هروقت به ییلاق می‌آمد خیمه خود را زیر درختان چنار باغ برپا می‌کرد 
                 و حتی سنگ‌های مرمر بنا را از جا کند و در نمای عمارت امیریه یا مدرسه نظام فعلی به کار برد. 
@@ -48,10 +44,10 @@
             </p>
     
         </div>
-        <div>
-            <p>سایر تصاویر</p>
-            <img src="{{ load_media }}image/department/garden2.jpg" alt="باغ" height="100" width="100">
-            <img src="{{ load_media }}image/department/garden3.jpg" alt="باغ" height="100" width="100">
+        <div class="container-fluid text-center">
+            <p style="font-weight: bold;">سایر تصاویر</p>
+            <img src="{{ load_media }}image/department/garden2.jpg" alt="باغ" style="width: 100px; height: 100px; margin: 15px 25px;">
+            <img src="{{ load_media }}image/department/garden3.jpg" alt="باغ" style="width: 100px; height: 100px; margin: 15px 25px;">
         </div>
     </div>
 {% endblock %}

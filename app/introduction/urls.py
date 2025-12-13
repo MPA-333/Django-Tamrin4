@@ -1,8 +1,14 @@
 from django.urls import path
-from app.introduction.views import introView, historyView, departmentView, museumView, gardenView, visit_wayView, date_rule_priceView
+from app.introduction.views import (
+    historyView,
+    departmentView,
+    museumView,
+    gardenView,
+    visit_wayView,
+    date_rule_priceView,
+)
 
 urlpatterns = [
-    path("", introView, name="intro"),
     path("history/", historyView, name="history"),
     path("department/", departmentView, name="department"),
     path("department/museum/", museumView, name="museum"),

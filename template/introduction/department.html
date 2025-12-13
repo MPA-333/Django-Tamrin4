@@ -3,26 +3,20 @@
 {% block title %}بخش های مختلف{% endblock %}
 
 {% block header %}
-    <nav class="navbar">
-        <div>
-            <ul class="navbar__ul">
-                <li><a href="{% url 'home' %}">خانه</a></li>
-                <li><a href="{% url 'intro' %}">صفحه قبلی</a></li>
-            </ul>
-        </div>
-        <div>
-            <p class="navbar__p">بخش های مختلف</p>
-        </div>
-    </nav>
+    
 {% endblock %}
 
 {% block main %}
-    <h1>بخش های مختلف باغ</h1>
-    <div>
-        <div>
-            <h2>موزه سینما</h2>
-            <img src="{{ load_media }}image/department/museum1.jpg" alt="موزه" height="250">
-            <p>
+    <div class="container-fluid bg-dark text-light text-center py-4">
+        <h1>بخش های مختلف باغ</h1>
+    </div>
+    {% include "partials/navbar.html" %}
+    
+    <div class="container-fluid">
+        <div class="list-group my-4 text-justify">
+            <h2 class="list-group-item list-group-item-info text-center">موزه سینما</h2>
+            <img class="list-group-item" src="{{ load_media }}image/department/museum1.jpg" alt="موزه" style="width: 800px; height: 250px; margin: 0 auto;">
+            <p class="list-group-item">
                 طرح ایجاد موزه‌ سینما در شهریور سال ۱۳۷۳ و به همت مدیران مرکز توسعه‌ فضاهای فرهنگی شهرداری تهران مطرح شد. 
                 سرانجام با تلاش‌های آقایان عباس کیارستمی، استاد عزت‌الله انتظامی، 
                 غلامرضا جلال امیدی، امیر ثباتی، بهزاد رحیمیان و عزیزالله ساعتی موزه‌ سینما در سال ۱۳۷۷ در مکان 
@@ -35,13 +29,12 @@
                 استاد عزت‌الله انتظامی نیز اولین مدیرعامل موزه‌ سینمای ایران بود.
                 <a href="{% url 'museum' %}">جزئیات</a>
             </p>
-            <hr/>
     
         </div>
-        <div>
-            <h2>محوطه باغ</h2>
-            <img src="{{ load_media }}image/department/garden1.jpg" alt="باغ" height="250">
-            <p>
+        <div class="list-group my-4 text-justify">
+            <h2 class="list-group-item list-group-item-info text-center">محوطه باغ</h2>
+            <img class="list-group-item" src="{{ load_media }}image/department/garden1.jpg" alt="باغ" style="width: 800px; height: 250px; margin: 0 auto;">
+            <p class="list-group-item">
                 باغ فردوس که با نام باغ موزه فردوس، باغ معیری و موزه سینما نیز شناخته می‌شود؛ 
                 یکی از باغ‌ها و جاهای دیدنی تهران است که در محله خوش آب‌وهوای باغ فردوس در شمال این شهر قرار دارد. 
                 این باغ در سال ۱۳۸۱ شمسی به موزه سینمای ایران تبدیل شده است. 

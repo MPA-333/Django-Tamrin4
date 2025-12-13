@@ -3,28 +3,22 @@
 {% block title %}نقشه دسترسی{% endblock %}
 
 {% block header %}
-    <nav class="navbar">
-        <div>
-            <ul class="navbar__ul">
-                <li><a href="{% url 'home' %}">خانه</a></li>
-                <li><a href="{% url 'intro' %}">صفحه قبلی</a></li>
-            </ul>
-        </div>
-        <div>
-            <p class="navbar__p">نقشه باغ</p>
-        </div>
-    </nav>
+    
 {% endblock %}
 
 {% block main %}
-    <h1>مسیر و نقشه بازدید از باغ</h1>
-    <div>
-        <div>
-            <h2>دانلود</h2>
-            <a href="{{ load_media }}image/map.pdf" download="map.pdf">دانلود نقشه</a>
+    <div class="container-fluid bg-dark text-light text-center py-4">
+        <h1>مسیر و نقشه بازدید از باغ</h1>
+    </div>
+    {% include "partials/navbar.html" %}
+
+    <div class="container-fluid">
+        <div class="my-4 text-center">
+            <p class="h2 ">دانلود</p>
+            <a class="h2 text-info" href="{{ load_media }}image/map.pdf" download="map.pdf">دانلود نقشه</a>
         </div>
         <div>
-            <h2>نقشه</h2>
+            <p class="h2">نقشه</p>
             <img src="{{ load_media }}image/map.png" alt="مسیر بازدید" width="100%" height="600px">
         </div>
     </div>

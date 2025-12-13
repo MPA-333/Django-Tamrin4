@@ -3,7 +3,7 @@
 {% block title %}خانه{% endblock %}
 
 {% block header %}
-    <nav class="navbar">
+    {% comment %} <nav class="navbar">
         <div>
             <ul class="navbar__ul">
                 <li><a href="{% url 'intro' %}">معرفی باغ</a></li>
@@ -16,12 +16,18 @@
         <div>
             <p class="navbar__p">خانه</p>
         </div>
-    </nav>
+    </nav> {% endcomment %}
+    <div class="container-fluid bg-dark text-light text-center py-4">
+        <h2>به سایت باغ موزه فردوس خوش آمدید</h2>
+        <p class="pt-3">این سایت به منظور ارائه اطلاعات در زمینه باغ موزه فردوس تهران پدید آمده</p>
+    </div>
+
+    {% include "partials/navbar.html" %}
 {% endblock %}
 
-{% block main %}
-    <h1>به سایت ما خوش آمدید</h1>
-{% endblock %}
+
+{% block main %}{% endblock %}
+
 
 {% block footer %}{% endblock %}
 

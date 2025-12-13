@@ -3,49 +3,60 @@
 {% block title %}درباره ما{% endblock %}
 
 {% block header %}
-    <nav class="navbar">
-        <div>
-            <ul class="navbar__ul">
-                <li><a href="{% url 'home' %}">خانه</a></li>
-            </ul>
-        </div>
-        <div>
-            <p class="navbar__p">درباره ما</p>
-        </div>
-    </nav>
+    
 {% endblock %}
 
 {% block main %}
-    <h1>تماس با ما</h1>
-    <p>
-        <dl>
-            <dt>آدرس : </dt>
-            <dd>تهران، خیابان ولیعصر (شمال)، بعد از سه راه زعفرانیه، نرسیده به میدان تجریش، خیابان باغ فردوس</dd>
-
-            <dt>شماره تماس : </dt>
-            <dd>۰۹۱۴۱۲۳۴۵۶۷ - ۰۹۲۱۱۲۳۴۵۶۷</dd>
-
-            <dt>دانلود مسیر بازدید : </dt>
-            <dd><a href="{{ load_media }}image/map.pdf" download="map.pdf">دانلود</a></dd>
-        </dl>
-    </p>
-    <hr/>
-    <p style="text-align: center;">شما همچنین میتوانید به ادمین سایت پیام بفرستید</p>
-    <div style="background-color: hsl(250, 50%, 50%); width: 600px; margin: 0% auto; border-radius: 6px;">
-        <form action="" method="POST">
-            {% csrf_token %}
-            <table style="width: 600px;">
-                {{ form.as_table }}
-                <tr>
-                    <td colspan="2" style="text-align: center;">
-                        <input style="font-family: Yekan; font-weight: bolder; width: 500px; " type="submit" value="ارسال">
-                    </td>
-                </tr>
-            </table>
-        </form>
+    <div class="container-fluid bg-dark text-light text-center py-4">
+        <h1>تماس با ما</h1>
     </div>
-    <div>
-        <br>
+    {% include "partials/navbar.html" %}
+    <div class="row container-md mx-5 my-5 bg-light">
+        <div class="col-lg">
+            <p>
+                <dl>
+                    <dt class="h2 py-4">آدرس : </dt>
+                    <dd class="h5 py-2">تهران، خیابان ولیعصر (شمال)، بعد از سه راه زعفرانیه، نرسیده به میدان تجریش، خیابان باغ فردوس</dd>
+
+                    <dt class="h2 py-4">شماره تماس : </dt>
+                    <dd class="h5 py-2">۰۹۱۴۱۲۳۴۵۶۷ - ۰۹۲۱۱۲۳۴۵۶۷</dd>
+
+                    <dt class="h2 py-4">دانلود مسیر بازدید : </dt>
+                    <dd class="h5 py-2"><a href="{{ load_media }}image/map.pdf" download="map.pdf">دانلود</a></dd>
+                </dl>
+            </p>
+        </div>
+
+        <div class="col-lg">
+            <p class="h2 text-center pt-4" style="font-weight: bolder;">ارتباط با ادمین</p>
+
+            <form action="" method="POST">
+                {% csrf_token %}
+                <div class="mb-3 mt-3">
+                    <label for="id_name" class="form-label">نام:</label>
+                    <input type="text" class="form-control" id="id_name" placeholder="اسم خودتان را وارد کنید" name="name" required maxlength="120">
+                </div>
+                <div class="mb-3 mt-3">
+                    <label for="id_family" class="form-label">نام خانوادگی:</label>
+                    <input type="text" class="form-control" id="id_family" placeholder="فامیلی خودتان را وارد کنید" name="family" required maxlength="120">
+                </div>
+                <div class="mb-3 mt-3">
+                    <label for="id_email" class="form-label">ایمیل:</label>
+                    <input type="email" class="form-control" id="id_email" name="email" placeholder="example@example.com" required maxlength="320">
+                </div>
+                <div class="mb-3 mt-3">
+                    <label for="id_subject" class="form-label">موضوع:</label>
+                    <input type="text" class="form-control" id="id_subject" name="subject" placeholder="موضوع پیام خود را تایین کنید" required maxlength="120">
+                </div>
+                <div>
+                    <label for="id_text">متن پیام:</label>
+                    <textarea class="form-control" cols="5" rows="5" id="id_text" name="text" required></textarea> 
+                </div>
+                <div class="d-grid">
+                    <button type="submit" class="btn btn-success">ارسال</button>
+                </div>
+            </form> 
+        </div>
     </div>
     
 {% endblock %}

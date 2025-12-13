@@ -1,0 +1,57 @@
+<nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="{% url 'home' %}">
+                <img style="width: 50px; height: 50px;" src="{{ logo }}" alt="لوگوی باغ موزه فردوس تهران">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mynavbar">
+                <ul class="navbar-nav me-auto">
+                    <!--##################################################-->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown">معرفی باغ
+                            <i class="bi bi-arrow-90deg-down"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="{% url 'history' %}">تاریخچه</a></li>
+                            <li><hr class="dropdown-divider"></hr></li>
+                            <li><a class="dropdown-item" href="{% url 'department' %}">بخش های باغ</a></li>
+                            <li><hr class="dropdown-divider"></hr></li>
+                            <li><a class="dropdown-item" href="{% url 'way' %}">مسیر بازدید</a></li>
+                            <li><hr class="dropdown-divider"></hr></li>
+                            <li><a class="dropdown-item" href="{% url 'pr' %}">برنامه و قوانین باغ</a></li>
+                        </ul>
+                    </li> 
+                    <!--##################################################-->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown">آموزش و پژوهش
+                            <i class="bi bi-arrow-90deg-down"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="{% url 'articles' %}">مقاله ها</a></li>
+                            <li><hr class="dropdown-divider"></hr></li>
+                            <li><a class="dropdown-item" href="#">کارگاه ها</a></li>
+                        </ul>
+                    </li>
+                    <!--##################################################-->
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">خاطرات بازدید</a>
+                    </li>
+                    <!--##################################################-->
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">گالری</a>
+                    </li>
+                    <!--##################################################-->
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'about' %}">تماس با ما</a>
+                    </li>
+                </ul>
+                <!--##################################################-->
+                <form class="d-flex">
+                    <input class="form-control me-2" type="text" placeholder="جست‌و‌جو">
+                    <button class="btn btn-primary" type="button"><i class="bi bi-search"></i></button>
+                </form>
+            </div>
+        </div>
+    </nav>

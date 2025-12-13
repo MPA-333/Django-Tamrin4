@@ -3,24 +3,18 @@
 {% block title %}لیست مقالات{% endblock title %}
 
 {% block header %}
-    <nav class="navbar">
-        <div>
-            <ul class="navbar__ul">
-                <li><a href="{% url 'home' %}">خانه</a></li>
-                <li><a href="{% url 'e_home' %}">صفحه قبلی</a></li>
-            </ul>
-        </div>
-        <div>
-            <p class="navbar__p">مقالات</p>
-        </div>
-    </nav>
+    
 {% endblock header %}
 
 {% block main %}
-    <h1>لیست مقالات</h1>
-    <div>
-        <table border="1">
-            <tr>
+    <div class="container-fluid bg-dark text-light text-center py-4">
+        <h1>لیست مقالات</h1>
+    </div>
+    {% include "partials/navbar.html" %}
+
+    <div class="container-fluid">
+        <table class="table table-hover table-bordered my-4">
+            <tr class="table-info">
                 <th>تصویر</th>
                 <th>عنوان</th>
                 <th>خلاصه</th>
