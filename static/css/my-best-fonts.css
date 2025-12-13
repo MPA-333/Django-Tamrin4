@@ -1,0 +1,131 @@
+/* ====================Yekan==================== */
+@font-face {
+    font-family: 'Yekan';
+    src: url('../font/yekan/Yekan.eot');
+    src: url('../font/yekan/Yekan.eot?#iefix') format('embedded-opentype'),
+        url('../font/yekan/Yekan.woff2') format('woff2'),
+        url('../font/yekan/Yekan.woff') format('woff'),
+        url('../font/yekan/Yekan.ttf') format('truetype'),
+        url('../font/yekan/Yekan.svg#Yekan') format('svg');
+    font-weight: normal;
+    font-style: normal;
+}
+/* ====================parastoo==================== */
+@font-face {
+  font-family: Parastoo;
+  src: url('../font/parastu/Parastoo.eot');
+  src: url('../font/parastu/Parastoo.eot?#iefix') format('embedded-opentype'),
+       url('../font/parastu/Parastoo.woff') format('woff'),
+       url('../font/parastu/Parastoo.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: Parastoo;
+  src: url('../font/parastu/Parastoo-Bold.eot');
+  src: url('../font/parastu/Parastoo-Bold.eot?#iefix') format('embedded-opentype'),
+       url('../font/parastu/Parastoo-Bold.woff') format('woff'),
+       url('../font/parastu/Parastoo-Bold.ttf') format('truetype');
+  font-weight: bold;
+}
+/* ====================sahel==================== */
+@font-face {
+  font-family: Sahel;
+  src: url('../font/sahel/Sahel.eot');
+  src: url('../font/sahel/Sahel.eot?#iefix') format('embedded-opentype'),
+       url('../font/sahel/Sahel.woff') format('woff'),
+       url('../font/sahel/Sahel.ttf') format('truetype');
+  font-weight: normal;
+}   
+@font-face {
+  font-family: Sahel;
+  src: url('../font/sahel/Sahel-Bold.eot');
+  src: url('../font/sahel/Sahel-Bold.eot?#iefix') format('embedded-opentype'),
+       url('../font/sahel/Sahel-Bold.woff') format('woff'),
+       url('../font/sahel/Sahel-Bold.ttf') format('truetype');
+  font-weight: bold;
+}
+@font-face {
+  font-family: Sahel;
+  src: url('Sahel-Black.eot');
+  src: url('Sahel-Black.eot?#iefix') format('embedded-opentype'),
+       url('Sahel-Black.woff') format('woff'),
+       url('Sahel-Black.ttf') format('truetype');
+  font-weight: 900;
+}
+/* ====================samim==================== */
+@font-face {
+  font-family: Samim;
+  src: url('../font/samim/Samim.eot');
+  src: url('../font/samim/Samim.eot?#iefix') format('embedded-opentype'),
+       url('../font/samim/Samim.woff') format('woff'),
+       url('../font/samim/Samim.ttf') format('truetype');
+  font-weight: normal;
+}
+@font-face {
+  font-family: Samim;
+  src: url('../font/samim/Samim-Bold.eot');
+  src: url('../font/samim/Samim-Bold.eot?#iefix') format('embedded-opentype'),
+       url('../font/samim/Samim-Bold.woff') format('woff'),
+       url('../font/samim/Samim-Bold.ttf') format('truetype');
+  font-weight: bold;
+}
+/* ====================shabnam==================== */
+@font-face {
+  font-family: Shabnam;
+  src: url('../font/shabnam/Shabnam.eot');
+  src: url('../font/shabnam/Shabnam.eot?#iefix') format('embedded-opentype'),
+       url('../font/shabnam/Shabnam.woff') format('woff'),
+       url('../font/shabnam/Shabnam.ttf') format('truetype');
+  font-weight: normal;
+}  
+@font-face {
+  font-family: Shabnam;
+  src: url('../font/shabnam/Shabnam-Bold.eot');
+  src: url('../font/shabnam/Shabnam-Bold.eot?#iefix') format('embedded-opentype'),
+       url('../font/shabnam/Shabnam-Bold.woff') format('woff'),
+       url('../font/shabnam/Shabnam-Bold.ttf') format('truetype');
+  font-weight: bold;
+}
+@font-face {
+  font-family: Shabnam;
+  src: url('../font/shabnam/Shabnam-Light.eot');
+  src: url('../font/shabnam/Shabnam-Light.eot?#iefix') format('embedded-opentype'),
+       url('../font/shabnam/Shabnam-Light.woff') format('woff'),
+       url('../font/shabnam/Shabnam-Light.ttf') format('truetype');
+  font-weight: 300;
+}
+/* ====================tanha==================== */
+@font-face {
+    font-family: Tanha;
+    src: url('../font/tanha/Tanha.eot');
+    src: url('../font/tanha/Tanha.eot?#iefix') format('embedded-opentype'),
+         url('../font/tanha/Tanha.woff') format('woff'),
+         url('../font/tanha/Tanha.ttf') format('truetype');
+    font-weight: normal;
+}
+/* ====================vazir==================== */
+@font-face {
+  font-family: Vazir;
+  src: url('../font/vazir/Vazir.eot');
+  src: url('../font/vazir/Vazir.eot?#iefix') format('embedded-opentype'),
+       url('../font/vazir/Vazir.woff') format('woff'),
+       url('../font/vazir/Vazir.ttf') format('truetype');
+  font-weight: normal;
+}    
+@font-face {
+  font-family: Vazir;
+  src: url('../font/vazir/Vazir-Bold.eot');
+  src: url('../font/vazir/Vazir-Bold.eot?#iefix') format('embedded-opentype'),
+       url('../font/vazir/Vazir-Bold.woff') format('woff'),
+       url('../font/vazir/Vazir-Bold.ttf') format('truetype');
+  font-weight: bold;
+}
+@font-face {
+  font-family: Vazir;
+  src: url('../font/vazir/Vazir-Light.eot');
+  src: url('../font/vazir/Vazir-Light.eot?#iefix') format('embedded-opentype'),
+       url('../font/vazir/Vazir-Light.woff') format('woff'),
+       url('../font/vazir/Vazir-Light.ttf') format('truetype');
+  font-weight: 300;
+}
