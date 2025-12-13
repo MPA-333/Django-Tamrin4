@@ -27,6 +27,12 @@ class ArticleDetailView(DetailView):
     context_object_name = "article_detail"
     template_name = "article/article_detail.html"
 
+    def get_object(self, queryset = None):
+        obj = super().get_object(queryset)
+        obj.seen += 1
+        obj.save(update_fields=["seen"])
+        return obj
+
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
         context["load_media"] = settings.MEDIA_URL
