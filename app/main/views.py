@@ -5,6 +5,14 @@ from django.http import HttpResponseRedirect
 from django.urls import reverse_lazy
 from django.conf import settings
 
+
+def loadLogo(request):
+    logo = settings.MEDIA_URL + "image/logo/ferdows_logo.png"
+    return {
+        "logo": logo,
+    }
+
+
 def homeView(request):
     return render(request, "main/home.html")
 
@@ -26,7 +34,7 @@ def aboutView(request):
             return HttpResponseRedirect(reverse_lazy("home"))
     else:
         form = MessageForm()
-        
+
     context["form"] = form
     context["load_media"] = settings.MEDIA_URL
     return render(request, "main/about.html", context)
