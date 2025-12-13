@@ -1,10 +1,11 @@
-from django.http import HttpResponse, HttpResponseNotFound
+from django.http import HttpResponse, HttpResponseNotFound, JsonResponse
 from django.conf import settings
 from django.core.files.storage import FileSystemStorage
 from django.views.generic.base import TemplateView
 from django.views.generic.list import ListView
 from django.views.generic.detail import DetailView
 from app.article.models import Article
+import json
 
 
 # ====================================================
@@ -56,3 +57,12 @@ def downloadArticleView(request, pk):
 
 # ====================================================
 # ====================================================
+
+def likeProccessView(request):
+    # id = json.loads(request.body)["articleId"]
+    # TODO
+    
+    context = {
+        "Message": "Liked!",
+    }
+    return JsonResponse(context)
