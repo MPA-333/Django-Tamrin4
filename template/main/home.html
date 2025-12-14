@@ -3,25 +3,10 @@
 {% block title %}خانه{% endblock %}
 
 {% block header %}
-    {% comment %} <nav class="navbar">
-        <div>
-            <ul class="navbar__ul">
-                <li><a href="{% url 'intro' %}">معرفی باغ</a></li>
-                <li><a href="#">گالری</a></li>
-                <li><a href="#">خاطرات بازدید</a></li>
-                <li><a href="{% url 'e_home' %}">پژوهش و آموزش</a></li>
-                <li><a href="{% url 'about' %}">تماس با ما</a></li>
-            </ul>
-        </div>
-        <div>
-            <p class="navbar__p">خانه</p>
-        </div>
-    </nav> {% endcomment %}
     <div class="container-fluid bg-dark text-light text-center py-4">
         <h2>به سایت باغ موزه فردوس خوش آمدید</h2>
         <p class="pt-3">این سایت به منظور ارائه اطلاعات در زمینه باغ موزه فردوس تهران پدید آمده</p>
     </div>
-
     {% include "partials/navbar.html" %}
 {% endblock %}
 
