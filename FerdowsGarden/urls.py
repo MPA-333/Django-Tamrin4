@@ -25,4 +25,5 @@ urlpatterns = [
     path("", include("app.main.urls")),
     path("intro/", include("app.introduction.urls")),
     path("educations/", include("app.article.urls")),
+    path("workshop/", include("app.workshop.urls")),
 ]+static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
