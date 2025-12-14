@@ -1,5 +1,6 @@
 from django.db import models
 from django.utils import timezone
+from uuid import uuid4
 # ====================================================================
 # ====================================================================
 # ====================================================================
@@ -18,6 +19,7 @@ class WorkshopStatus(models.Model):
 # ====================================================================
 # ====================================================================
 def uploadImagePath(instance, name):
+    name = f"{uuid4()}_{name}"
     return f"image/workshop/{name}"
 
 class Workshop(models.Model):
@@ -45,6 +47,7 @@ class Workshop(models.Model):
 # ====================================================================
 # ====================================================================
 def uploadImageGalleryPath(instance, name):
+    name = f"{uuid4()}_{name}.jpg"
     return f"image/workshop/report/{instance.workshop.title}/{name}"
 
 class WorkshopGallery(models.Model):
