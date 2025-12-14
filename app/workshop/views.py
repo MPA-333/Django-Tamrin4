@@ -1,3 +1,8 @@
-from django.shortcuts import render
+from app.workshop.models import Workshop
+from django.views.generic.list import ListView
 
-# Create your views here.
+
+class WorkshopInformationView(ListView):
+    model = Workshop
+    template_name = "workshop/informations.html"
+
