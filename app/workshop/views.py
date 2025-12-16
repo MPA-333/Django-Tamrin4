@@ -9,6 +9,10 @@ class WorkshopInformationView(ListView):
     context_object_name = "workshops"
     paginate_by = 3
 
+    def get_queryset(self):
+        query =  super().get_queryset().filter(isActive=False)
+        return query
+
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
         context["load_media"] = settings.MEDIA_URL
