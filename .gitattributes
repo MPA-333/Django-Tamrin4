@@ -1,3 +1,12 @@
-media/image/*.{png,jpg,pdf} binary
+media/image/*.{png,jpg,pdf,ico} binary
 
-media/image/department/*.{png,jpg,pdf} binary
+media/image/department/*.{png,jpg,pdf,ico} binary
+
+media/image/article/*.{png,jpg,pdf,ico} binary
+
+media/image/logo/*.{png,jpg,pdf,ico} binary
+
+media/image/workshop/*.{png,jpg,pdf,ico} binary
+
+static/favicon/*.{png,jpg,pdf,ico} binary
+
