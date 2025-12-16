@@ -26,7 +26,7 @@
                     <li class="list-group-item">{{ item.information }}</li>
                     <li class="list-group-item">{{ item.registration }}</li>
                     {% if item.status.code == 3 %}
-                        <li class="list-group-item list-group-item-action"><a class="text-decoration-none text-info" href="#">لینک مشاهده گزارش کار</a></li>
+                        <li class="list-group-item list-group-item-action"><a class="text-decoration-none text-info" href="{% url 'information_detail' item.id %}">لینک مشاهده گزارش کار</a></li>
                     {% else %}
                         <li class="list-group-item disabled"><a class="text-decoration-none text-secondary" href="#">هنوز برگزار نشده است</a></li>
                     {% endif %}

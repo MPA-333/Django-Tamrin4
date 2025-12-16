@@ -1,0 +1,35 @@
+{% extends 'index.html' %}
+
+{% block title %}
+    گزارش و جزئیات کارگاه
+{% endblock title %}
+
+
+{% block header %}
+    <div class="container-fluid bg-dark text-light text-center py-4">
+        <h2>گزارش کار و جزئیات در مورد کارگاه انتخاب شده</h2>
+    </div>
+    {% include "partials/navbar.html" %}
+{% endblock header %}
+
+
+{% block main %}
+    <div class="container-fluid">
+        <div class="container-fluid my-4 py-2 px-2">
+            <ul class="list-group my-3 py-2 px-2">
+                <li class="list-group-item list-group-item-success text-center">{{ item.title }}</li>
+                <li class="list-group-item text-center"><img src="{{ load_media }}{{ item.image }}" alt="{{ item.title }}" style="width: 50%; height: 400px;"></li>
+                <li class="list-group-item">{{ item.dateTime }}</li>
+                <li class="list-group-item">{{ item.place }}</li>
+                <li class="list-group-item">{{ item.teacher }}</li>
+                <li class="list-group-item">{{ item.information }}</li>
+                <li class="list-group-item">{{ item.registration }}</li>
+                <li class="list-group-item list-group-item-info"><span style="font-weight: bolder;">گزارش کار:</span> {{ item.report }}</li>
+                <li class="list-group-item list-group-item-info"><span style="font-weight: bolder;">تعداد بازدید:</span> {{ item.seen }}</li>
+            </ul>
+        </div>
+    </div>
+{% endblock main %}
+
+
+{% block footer %}{% endblock footer %}
