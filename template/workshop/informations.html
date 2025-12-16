@@ -15,7 +15,7 @@
 
 {% block main %}
     <div class="container-fluid">
-        <div class="container-fluid my-4 mx-4 py-2 px-2">
+        <div class="container-fluid my-4 py-2 px-2">
             {% for item in workshops %}
                 <ul class="list-group my-3 py-2 px-2">
                     <li class="list-group-item list-group-item-warning text-center">{{ item.title }}</li>
@@ -25,7 +25,11 @@
                     <li class="list-group-item">{{ item.teacher }}</li>
                     <li class="list-group-item">{{ item.information }}</li>
                     <li class="list-group-item">{{ item.registration }}</li>
-                    <li class="list-group-item list-group-item-action"><a href="#">لینک مشاهده گزارش کار</a></li>
+                    {% if item.status.code == 3 %}
+                        <li class="list-group-item list-group-item-action"><a class="text-decoration-none text-info" href="#">لینک مشاهده گزارش کار</a></li>
+                    {% else %}
+                        <li class="list-group-item disabled"><a class="text-decoration-none text-secondary" href="#">هنوز برگزار نشده است</a></li>
+                    {% endif %}
                 </ul>
             {% empty %}
                 <ul class="list-group">

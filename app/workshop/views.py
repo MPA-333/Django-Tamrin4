@@ -10,7 +10,7 @@ class WorkshopInformationView(ListView):
     paginate_by = 3
 
     def get_queryset(self):
-        query =  super().get_queryset().filter(isActive=False)
+        query =  super().get_queryset().filter(isActive=True)
         return query
 
     def get_context_data(self, **kwargs):
