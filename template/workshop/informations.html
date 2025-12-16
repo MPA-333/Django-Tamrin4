@@ -14,6 +14,26 @@
 
 
 {% block main %}
+    <div class="container-fluid">
+        <div class="container-fluid my-4 mx-4 py-2 px-2">
+            {% for item in workshops %}
+                <ul class="list-group my-3 py-2 px-2">
+                    <li class="list-group-item list-group-item-warning text-center">{{ item.title }}</li>
+                    <li class="list-group-item text-center"><img src="{{ load_media }}{{ item.image }}" alt="{{ item.title }}" style="width: 50%; height: 400px;"></li>
+                    <li class="list-group-item">{{ item.dateTime }}</li>
+                    <li class="list-group-item">{{ item.place }}</li>
+                    <li class="list-group-item">{{ item.teacher }}</li>
+                    <li class="list-group-item">{{ item.information }}</li>
+                    <li class="list-group-item">{{ item.registration }}</li>
+                    <li class="list-group-item list-group-item-action"><a href="#">لینک مشاهده گزارش کار</a></li>
+                </ul>
+            {% empty %}
+                <ul class="list-group">
+                    <li class="list-group-item">لیست کارگاه ها خالی است</li>
+                </ul>
+            {% endfor %}
+        </div>
+    </div>
 {% endblock main %}
 
 
